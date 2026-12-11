@@ -51,27 +51,28 @@ p {
     transition: 0.3s;
 }
 
-<div class="lista-certificados">
 
-    <a href="doc/certificado-javascript.pdf"
-       target="_blank">
-        <p class="badge bg-info">
-            JavaScript: programando na linguagem web
-        </p>
-    </a>
+.habilidades:hover .badge {
+    background-color: var(--cor-branco) !important;
+    color: var(--cor-preto);
+    transform: scale(1.15);
+    transition: 0.3s;
+}
 
-    <a href="doc/certificado-react-native.pdf"
-       target="_blank">
-        <p class="badge bg-info">
-            React Native
-        </p>
-    </a>
+.lista-certificados {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
 
-    <a href="doc/certificado-formacao.pdf"
-       target="_blank">
-        <p class="badge bg-info">
-            Formação Docente
-        </p>
-    </a>
+.lista-certificados a {
+    display: inline-block;
+    text-decoration: none;
+    width: fit-content;
+}
 
-</div>
+.lista-certificados a p {
+    margin: 0;
+    padding: 10px;
+}
