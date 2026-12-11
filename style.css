@@ -50,3 +50,28 @@ p {
     transform: scale(1.15);
     transition: 0.3s;
 }
+
+<div class="lista-certificados">
+
+    <a href="doc/certificado-javascript.pdf"
+       target="_blank">
+        <p class="badge bg-info">
+            JavaScript: programando na linguagem web
+        </p>
+    </a>
+
+    <a href="doc/certificado-react-native.pdf"
+       target="_blank">
+        <p class="badge bg-info">
+            React Native
+        </p>
+    </a>
+
+    <a href="doc/certificado-formacao.pdf"
+       target="_blank">
+        <p class="badge bg-info">
+            Formação Docente
+        </p>
+    </a>
+
+</div>
